@@ -20,5 +20,7 @@ Multiagent system for proving math theorems.
     ```bash
     uv run python -m ipykernel install --name=agentskernel --prefix=./.venv
     ```
-4. Open notebook `multiagent_proof_system.ipynb`. Then, select the kernel and run the notebook.
+4. Get .env file from me.
+
+5. Open notebook `multiagent_proof_system.ipynb`. Then, select the kernel and run the notebook.
     
