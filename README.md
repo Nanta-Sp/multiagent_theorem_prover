@@ -10,7 +10,7 @@ Multiagent system for proving math theorems.
 
 1. Clone the repository:
     ```
-    git clone https://github.com/yourusername/Agents.git
+    git clone https://github.com/Nanta-Sp/multiagent_theorem_prover.git
     ```
 2. Install dependencies:
     ```bash
